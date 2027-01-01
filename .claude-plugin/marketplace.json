@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "metadata": {
+    "description": "Kneepad for Claude Code: a local safety layer that checks agent tool calls before they run.",
+    "version": "0.1.0"
+  },
+  "name": "kneepad",
+  "owner": {
+    "name": "Sandy",
+    "url": "https://github.com/workupsandy/kneepad"
+  },
+  "plugins": [
+    {
+      "category": "security",
+      "description": "Checks Claude Code shell, file-write and MCP tool calls against 265 rules before they run (allow / ask / deny), with safety snapshots and a tamper-evident audit log. Requires: pip install kneepad.",
+      "name": "kneepad",
+      "source": "./",
+      "tags": [
+        "safety",
+        "security",
+        "hooks",
+        "guardrails"
+      ]
+    }
+  ]
+}

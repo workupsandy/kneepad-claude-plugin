@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "author": {
+    "name": "Sandy",
+    "url": "https://github.com/workupsandy/kneepad"
+  },
+  "description": "Local safety layer for Claude Code: checks shell, file-write and MCP tool calls against 265 rules before they run and answers allow, ask or deny. Requires the kneepad pip package.",
+  "displayName": "Kneepad",
+  "homepage": "https://kneepad.dev",
+  "keywords": [
+    "safety",
+    "security",
+    "hooks",
+    "guardrails",
+    "destructive-commands",
+    "audit-log"
+  ],
+  "license": "MIT",
+  "name": "kneepad",
+  "repository": "https://github.com/workupsandy/kneepad",
+  "version": "0.1.0"
+}
